@@ -1,4 +1,4 @@
 Welcome to the hackaton wiki!
 
 
-[Next](About this)
+[Next](https://github.com/marcelososa/hackaton/wiki/About-this)
